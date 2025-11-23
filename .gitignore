@@ -1,0 +1,5 @@
+backend/venv/ 
+backend/mongodata/ 
+__pycache__/ 
+node_modules/ 
+.env 
